@@ -1,5 +1,74 @@
 Go Fish is a Fabric mod that aims to enhance Minecraft fishing. It takes inspiration from Stardew Valley and Terraria to bring you a more immersive experience that rewards chilling at the beach and fishing the time away.
 
+### General Content
+---
+
+Go Fish adds in general Fish, which are obtainable globally in any area for each dimension, and biome-specific Fish, which are only obtainable in certain areas.
+
+**Overworld**
+
+* *Global Crates*
+    * Wooden Crate
+    * Iron Crate
+    * Golden Crate
+    * Diamond Crate
+
+* *Icy*
+    * Icicle Fish
+    * Snowball Fish
+    * Frosted Crate
+
+* *Swamp*
+    * Slimefish
+    * Lilyfish
+    * Slimey Crate
+
+* *Mesa*
+    * Terrafish
+
+* *Plains & Forests*
+    * Carrot Carp
+    * Oakfish
+    * Supply Crate
+
+* *Misc*
+    * *During a full moon*:
+        * Lunarfish 
+        * Galaxy Starfish
+        * Starry Salmon
+        * Nebula Swordfish
+        * Astral Crate
+    * *Weather-specific*:
+        * Rainy Bass
+        * Thundering Bass
+        * Blizzard Bass
+    * *Location-specific*:
+        * Cloudy Crab
+
+**The Nether**
+* *Global*:
+    * Smokey Salmon
+    * Magma Cod
+    * Bonefish
+    * Obsidian Halibut
+    * Basalt Bass
+    * Spikerfish
+    * Fiery Crate
+
+* *Basalt Deltas*
+    * Gilded Blackstone Carp
+    * Gilded Blackstone Crate
+    * Blackstone Trout
+
+* *Soul Sand Valley*
+    * Soul Salmon
+    * Soul Crate
+
+**The End**
+
+Baked Endfish
+
+### Design Philosophy
 ---
 
 Go Fish has a few important views about the fishing mechanic that shape how it is balanced.
@@ -18,3 +87,4 @@ Go Fish has a few important views about the fishing mechanic that shape how it i
 
 ---
 
+# 
